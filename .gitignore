@@ -1,0 +1,19 @@
+# --- Môi trường & Dependencies ---
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+
+# --- Cấu hình & Biến môi trường ---
+.env
+
+# --- File hệ thống & IDE ---
+.vscode/
+.DS_Store
+*.log
+
+# --- File dự án cụ thể ---
+# Giữ lại 'best.pt' nếu nó là model quan trọng, 
+# nhưng nếu file quá lớn (>100MB), hãy cân nhắc dùng Git LFS
+uploads/
