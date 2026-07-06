@@ -73,10 +73,8 @@ app.post('/api/sessions/end', async (req, res) => {
 });
 
 
-// Vẫn giữ router tĩnh phòng trường hợp cần test local
 app.use('/static_images', express.static(path.join(__dirname, 'uploads')));
 
-// Cấu hình Multer lưu ảnh gốc vào thư mục api-pcb/uploads/
 const storage = multer.diskStorage({
     destination: (req, file, cb) => { cb(null, 'uploads/'); },
     filename: (req, file, cb) => { cb(null, Date.now() + path.extname(file.originalname)); }
@@ -94,8 +92,90 @@ function writeLog(message) {
         if (err) console.error(`[Lỗi ghi file log.txt]: ${err.message}`);
     });
 }
+//api lấy danh sách lỗi 
+app.get('/api/search/suggestions', async (req, res) => {
+  const query = req.query.q || '';
+  try {
+    const [rows] = await db.query(
+      "SELECT DISTINCT fault_class FROM scan_faults WHERE fault_class LIKE ? LIMIT 5",
+      [`%${query}%`]
+    );
+    res.json(rows.map(r => r.fault_class));
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
 
-// Kiểm tra kết nối DB lúc khởi động
+//api search history
+app.get('/api/search', async (req, res) => {
+  const deviceId = req.headers['x-device-id'];
+  const keyword = req.query.q || '';
+
+  if (!deviceId) return res.status(403).json({ error: "Thiếu định danh thiết bị" });
+
+  try {
+    const [rows] = await db.query(
+      `SELECT h.id, h.original_image, h.created_at, h.is_passed, 
+              COUNT(f.id) as fault_count
+       FROM scan_history h
+       LEFT JOIN scan_faults f ON h.id = f.history_id
+       WHERE h.device_id = ? 
+         AND (
+           h.id LIKE ? 
+           OR h.original_image LIKE ? 
+           OR f.fault_class LIKE ?
+         )
+       GROUP BY h.id
+       ORDER BY h.created_at DESC`,
+      [deviceId, `%${keyword}%`, `%${keyword}%`, `%${keyword}%`]
+    );
+    res.json(rows);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: "Lỗi truy vấn cơ sở dữ liệu" });
+  }
+});
+
+//history list 
+app.get('/api/history', async (req, res) => {
+  const deviceId = req.headers['x-device-id'];
+  const keyword = req.query.q || '';
+  const faultType = req.query.type;
+
+  if (!deviceId) return res.status(403).json({ error: "Thiếu định danh thiết bị" });
+
+  try {
+    let sql = `
+      SELECT h.id, h.original_image, h.created_at, h.is_passed, 
+             COUNT(f.id) as fault_count
+      FROM scan_history h
+      LEFT JOIN scan_faults f ON h.id = f.history_id
+      WHERE h.device_id = ? 
+        AND (
+          h.id LIKE ? 
+          OR h.original_image LIKE ? 
+          OR f.fault_class LIKE ?
+        )
+    `;
+
+    const params = [deviceId, `%${keyword}%`, `%${keyword}%`, `%${keyword}%`];
+
+    if (faultType && faultType !== 'Tất cả') {
+      sql += ' AND f.fault_class = ?';
+      params.push(faultType);
+    }
+
+    sql += ' GROUP BY h.id ORDER BY h.created_at DESC';
+
+    const [rows] = await db.query(sql, params);
+    res.json(rows);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: "Lỗi truy vấn cơ sở dữ liệu" });
+  }
+});
+
+// check db
 db.getConnection()
   .then(conn => {
       writeLog("[DATABASE] Kết nối MySQL thành công!");

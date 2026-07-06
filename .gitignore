@@ -12,6 +12,7 @@ __pycache__/
 .vscode/
 .DS_Store
 *.log
+log.txt
 
 # --- File dự án cụ thể ---
 # Giữ lại 'best.pt' nếu nó là model quan trọng, 
