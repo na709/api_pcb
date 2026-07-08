@@ -255,3 +255,42 @@
 [02:41:31 7/7/2026] [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
 [02:41:31 7/7/2026] ================================================================
 [02:41:31 7/7/2026] [DATABASE] Kết nối MySQL thành công!
+[03:37:00 7/7/2026] ================================================================
+[03:37:00 7/7/2026] [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+[03:37:00 7/7/2026] ================================================================
+[03:37:00 7/7/2026] [DATABASE] Kết nối MySQL thành công!
+[11:11:57 8/7/2026] ================================================================
+[11:11:57 8/7/2026] [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+[11:11:57 8/7/2026] ================================================================
+[11:11:57 8/7/2026] [DATABASE] Kết nối MySQL thành công!
+[11:35:53 8/7/2026] ================================================================
+[11:35:53 8/7/2026] [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+[11:35:53 8/7/2026] ================================================================
+[11:35:53 8/7/2026] [DATABASE] Kết nối MySQL thành công!
+[11:39:03 8/7/2026] ================================================================
+[11:39:03 8/7/2026] [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+[11:39:03 8/7/2026] ================================================================
+[11:39:03 8/7/2026] [DATABASE] Kết nối MySQL thành công!
+[11:39:53 8/7/2026] ================================================================
+[11:39:53 8/7/2026] [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+[11:39:53 8/7/2026] ================================================================
+[11:39:53 8/7/2026] [DATABASE] Kết nối MySQL thành công!
+[11:40:55 8/7/2026] [YÊU CẦU MỚI] Device: unknown_device | File: 1783485655533.jpg -> Đang gửi sang Python AI...
+[11:40:56 8/7/2026] [THÀNH CÔNG] Đã phản hồi Client trong 1351ms. Bắt đầu xử lý ngầm (S3 + DB)...
+[11:41:03 8/7/2026] [YÊU CẦU MỚI] Device: unknown_device | File: 1783485663415.jpg -> Đang gửi sang Python AI...
+[11:41:03 8/7/2026] [THÀNH CÔNG] Đã phản hồi Client trong 53ms. Bắt đầu xử lý ngầm (S3 + DB)...
+[11:41:04 8/7/2026] [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783485655533.jpg
+[11:41:04 8/7/2026] [YÊU CẦU MỚI] Device: unknown_device | File: 1783485664627.jpg -> Đang gửi sang Python AI...
+[11:41:04 8/7/2026] [THÀNH CÔNG] Đã phản hồi Client trong 52ms. Bắt đầu xử lý ngầm (S3 + DB)...
+[11:41:10 8/7/2026] [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783485663415.jpg
+[11:41:12 8/7/2026] [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783485664627.jpg
+[11:44:21 8/7/2026] ================================================================
+[11:44:21 8/7/2026] [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+[11:44:21 8/7/2026] ================================================================
+[11:44:21 8/7/2026] [DATABASE] Kết nối MySQL thành công!
+[11:45:38 8/7/2026] [YÊU CẦU MỚI] Device: unknown_device | File: 1783485938848.jpg -> Đang gửi sang Python AI...
+[11:45:38 8/7/2026] [THÀNH CÔNG] Đã phản hồi Client trong 78ms. Bắt đầu xử lý ngầm (S3 + DB)...
+[11:45:41 8/7/2026] [YÊU CẦU MỚI] Device: unknown_device | File: 1783485941557.jpg -> Đang gửi sang Python AI...
+[11:45:41 8/7/2026] [THÀNH CÔNG] Đã phản hồi Client trong 61ms. Bắt đầu xử lý ngầm (S3 + DB)...
+[11:45:46 8/7/2026] [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783485938848.jpg
+[11:45:47 8/7/2026] [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783485941557.jpg

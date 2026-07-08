@@ -11,7 +11,7 @@ const { S3Client, PutObjectCommand } = require("@aws-sdk/client-s3");
 const app = express();
 const PORT = process.env.PORT || 3000; 
 
-// VỊ TRÍ ĐIỀU CHỈNH: Đưa lên trên cùng ngay sau khi khởi tạo app
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
@@ -40,7 +40,7 @@ app.post('/api/sessions/start', async (req, res) => {
         return res.status(400).json({ success: false, message: 'Server không nhận được dữ liệu JSON' });
     }
 
-    const deviceId = req.body.device_id;
+    const deviceId = req.headers['x-device-id'] || req.body.device_id;
     if (!deviceId) {
         console.error("Lỗi: Không nhận được device_id trong body:", req.body);
         return res.status(400).json({ success: false, message: 'Thiếu device_id' });
@@ -108,7 +108,7 @@ app.get('/api/search/suggestions', async (req, res) => {
 
 //api search history
 app.get('/api/search', async (req, res) => {
-  const deviceId = req.headers['x-device-id'];
+  const deviceId = req.headers['x-device-id'] || req.body.device_id;
   const keyword = req.query.q || '';
 
   if (!deviceId) return res.status(403).json({ error: "Thiếu định danh thiết bị" });
@@ -138,7 +138,7 @@ app.get('/api/search', async (req, res) => {
 
 //history list 
 app.get('/api/history', async (req, res) => {
-  const deviceId = req.headers['x-device-id'];
+  const deviceId = req.headers['x-device-id'] || req.body.device_id;
   const keyword = req.query.q || '';
   const faultType = req.query.type;
 
@@ -183,9 +183,9 @@ db.getConnection()
   })
   .catch(err => writeLog(`[DATABASE LỖI] Không thể kết nối MySQL: ${err.message}`));
 
-// ========================================================
-// ☁️ CẤU HÌNH KẾT NỐI S3 TỪ BIẾN MÔI TRƯỜNG (.env)
-// ========================================================
+// ========================
+// ☁️ CẤU HÌNH KẾT NỐI S3
+// ========================
 const s3Client = new S3Client({
     endpoint: process.env.S3_ENDPOINT, 
     region: process.env.S3_REGION, 
@@ -198,7 +198,7 @@ const s3Client = new S3Client({
 
 const BUCKET_NAME = process.env.S3_BUCKET_NAME;
 
-// 🚀 HÀM UPLOAD TỪNG FILE LÊN S3
+// 🚀 HÀM UPLOAD FILE LÊN S3
 async function uploadToS3(localFilePath, fileName, subFolder) {
     const fileStream = fs.createReadStream(localFilePath);
     
@@ -234,7 +234,7 @@ app.post('/api/analyze-pcb', upload.single('image'), async (req, res) => {
     const originalFileName = req.file.filename; 
     const originalLocalPath = path.join(__dirname, req.file.path);
     
-    const deviceId = req.body.device_id;
+    const deviceId = req.headers['x-device-id'] || req.body.device_id;
     if (!deviceId) {
     writeLog("[LỖI] Thiếu device_id trong request ảnh");
     return res.status(400).json({ success: false, message: 'Thiếu device_id' });
