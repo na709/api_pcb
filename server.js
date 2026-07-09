@@ -2,22 +2,57 @@ require('dotenv').config();
 
 const mysql = require('mysql2/promise');
 const express = require('express');
+const http = require('http');
+const app = express();
+const server = http.createServer(app);
 const multer = require('multer');
 const path = require('path');
 const fs = require('fs');
 const axios = require('axios');
 const { S3Client, PutObjectCommand } = require("@aws-sdk/client-s3");
+const winston = require('winston');
+const io = require('socket.io')(server);
+io.on('connection', (socket) => {
+    const deviceId = socket.handshake.query.deviceId;
+    socket.join(deviceId);
+    logger.info(`Socket: Device ${deviceId} đã kết nối.`);
+});
+app.set('socketio', io);
 
-const app = express();
+
 const PORT = process.env.PORT || 3000; 
 
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// ========================================================
-// 🗄️ CẤU HÌNH KẾT NỐI MYSQL TỪ .ENV
-// ========================================================
+
+// logging configuration
+const fileLogFormat = winston.format.printf(({ level, message, timestamp, stack }) => {
+  return `${timestamp} [${level.toUpperCase()}]: ${message}` + (stack ? `\n${stack}` : '');
+});
+
+const logger = winston.createLogger({
+  level: 'info',
+  format: winston.format.combine(
+    winston.format.timestamp({ format: 'YYYY-MM-DD HH:mm:ss' }),
+    winston.format.errors({ stack: true }),
+    fileLogFormat
+  ),
+  transports: [
+    new winston.transports.File({ filename: 'app.txt' }),
+  ],
+});
+
+if (process.env.NODE_ENV !== 'production') {
+  logger.add(new winston.transports.Console({
+    format: winston.format.combine(winston.format.colorize(), fileLogFormat),
+  }));
+}
+
+// ==========================
+// 🗄️ CẤU HÌNH KẾT NỐI MYSQL
+// ==========================
 const db = mysql.createPool({
     host: process.env.DB_HOST,
     port: process.env.DB_PORT,
@@ -33,8 +68,8 @@ const db = mysql.createPool({
 app.post('/api/sessions/start', async (req, res) => {
 
     const body = req.body || {}; 
-    console.log("Header nhận được:", req.headers['content-type']);
-    console.log("Body nhận được:", req.body);
+    logger.info("Header nhận được:", req.headers['content-type']);
+    logger.info("Body nhận được:", req.body);
 
     if (!req.body || typeof req.body !== 'object') {
         return res.status(400).json({ success: false, message: 'Server không nhận được dữ liệu JSON' });
@@ -42,7 +77,7 @@ app.post('/api/sessions/start', async (req, res) => {
 
     const deviceId = req.headers['x-device-id'] || req.body.device_id;
     if (!deviceId) {
-        console.error("Lỗi: Không nhận được device_id trong body:", req.body);
+        logger.error("Lỗi: Không nhận được device_id trong body:", req.body);
         return res.status(400).json({ success: false, message: 'Thiếu device_id' });
     }
 
@@ -53,13 +88,13 @@ app.post('/api/sessions/start', async (req, res) => {
         );
         res.json({ success: true, session_id: result.insertId });
     } catch (error) {
-        console.error("LỖI INSERT DB:", error);
+        logger.error("LỖI INSERT DB:", error);
         res.status(500).json({ success: false, message: 'Lỗi server' });
     }
 });
 //end session
 app.post('/api/sessions/end', async (req, res) => {
-    console.log("Nhận lệnh kết thúc phiên từ Client:", req.body);
+    logger.info("Nhận lệnh kết thúc phiên từ Client:", req.body);
     
     const sessionId = req.body.session_id;
     if (!sessionId) return res.status(400).json({ success: false });
@@ -82,110 +117,63 @@ const storage = multer.diskStorage({
 const upload = multer({ storage: storage });
 
 if (!fs.existsSync('uploads')){ fs.mkdirSync('uploads'); }
-const LOG_FILE_PATH = path.join(__dirname, 'log.txt');
 
-function writeLog(message) {
-    const timestamp = new Date().toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' });
-    const logMessage = `[${timestamp}] ${message}\n`;
-    console.log(message);
-    fs.appendFile(LOG_FILE_PATH, logMessage, (err) => {
-        if (err) console.error(`[Lỗi ghi file log.txt]: ${err.message}`);
-    });
-}
+
 //api lấy danh sách lỗi 
 app.get('/api/search/suggestions', async (req, res) => {
-  const query = req.query.q || '';
+  const query = req.query.q || "";
   try {
-    const [rows] = await db.query(
-      "SELECT DISTINCT fault_class FROM scan_faults WHERE fault_class LIKE ? LIMIT 5",
-      [`%${query}%`]
-    );
+    const sql = `SELECT DISTINCT fault_class FROM scan_faults WHERE fault_class LIKE ? LIMIT 5`;
+    const [rows] = await db.execute(sql, [`%${query}%`]);
     res.json(rows.map(r => r.fault_class));
   } catch (err) {
-    res.status(500).json({ error: err.message });
+    res.status(500).json([]);
   }
 });
 
 //api search history
 app.get('/api/search', async (req, res) => {
-  const deviceId = req.headers['x-device-id'] || req.body.device_id;
-  const keyword = req.query.q || '';
+  const query = req.query.q;
+  const searchTerm = query ? `%${query.trim()}%` : null;
 
-  if (!deviceId) return res.status(403).json({ error: "Thiếu định danh thiết bị" });
+  let sql = `
+    SELECT 
+        h.*, 
+        COUNT(f.id) as fault_Count,
+        SUM(CASE WHEN f.fault_class LIKE ? THEN 1 ELSE 0 END) as matched_Count
+    FROM scan_history h
+    LEFT JOIN scan_faults f ON h.id = f.history_id
+    GROUP BY h.id
+  `;
+
+  const params = [searchTerm];
+
+  if (query && query.trim() !== "") {
+    sql += ` HAVING matched_Count > 0`;
+  }
+
+  sql += ` ORDER BY h.created_at DESC`;
 
   try {
-    const [rows] = await db.query(
-      `SELECT h.id, h.original_image, h.created_at, h.is_passed, 
-              COUNT(f.id) as fault_count
-       FROM scan_history h
-       LEFT JOIN scan_faults f ON h.id = f.history_id
-       WHERE h.device_id = ? 
-         AND (
-           h.id LIKE ? 
-           OR h.original_image LIKE ? 
-           OR f.fault_class LIKE ?
-         )
-       GROUP BY h.id
-       ORDER BY h.created_at DESC`,
-      [deviceId, `%${keyword}%`, `%${keyword}%`, `%${keyword}%`]
-    );
-    res.json(rows);
+    const [results] = await db.execute(sql, params);
+    res.json(results);
   } catch (err) {
-    console.error(err);
-    res.status(500).json({ error: "Lỗi truy vấn cơ sở dữ liệu" });
+    res.status(500).json({ error: err.message });
   }
 });
 
-//history list 
-app.get('/api/history', async (req, res) => {
-  const deviceId = req.headers['x-device-id'] || req.body.device_id;
-  const keyword = req.query.q || '';
-  const faultType = req.query.type;
 
-  if (!deviceId) return res.status(403).json({ error: "Thiếu định danh thiết bị" });
-
-  try {
-    let sql = `
-      SELECT h.id, h.original_image, h.created_at, h.is_passed, 
-             COUNT(f.id) as fault_count
-      FROM scan_history h
-      LEFT JOIN scan_faults f ON h.id = f.history_id
-      WHERE h.device_id = ? 
-        AND (
-          h.id LIKE ? 
-          OR h.original_image LIKE ? 
-          OR f.fault_class LIKE ?
-        )
-    `;
-
-    const params = [deviceId, `%${keyword}%`, `%${keyword}%`, `%${keyword}%`];
-
-    if (faultType && faultType !== 'Tất cả') {
-      sql += ' AND f.fault_class = ?';
-      params.push(faultType);
-    }
-
-    sql += ' GROUP BY h.id ORDER BY h.created_at DESC';
-
-    const [rows] = await db.query(sql, params);
-    res.json(rows);
-  } catch (err) {
-    console.error(err);
-    res.status(500).json({ error: "Lỗi truy vấn cơ sở dữ liệu" });
-  }
-});
 
 // check db
 db.getConnection()
   .then(conn => {
-      writeLog("[DATABASE] Kết nối MySQL thành công!");
+      logger.info("[DATABASE] Kết nối MySQL thành công!");
       conn.release();
   })
-  .catch(err => writeLog(`[DATABASE LỖI] Không thể kết nối MySQL: ${err.message}`));
+  .catch(err => logger.error(`[DATABASE LỖI] Không thể kết nối MySQL: ${err.message}`, err));
 
-// ========================
-// ☁️ CẤU HÌNH KẾT NỐI S3
-// ========================
+
+// s3 config
 const s3Client = new S3Client({
     endpoint: process.env.S3_ENDPOINT, 
     region: process.env.S3_REGION, 
@@ -198,7 +186,7 @@ const s3Client = new S3Client({
 
 const BUCKET_NAME = process.env.S3_BUCKET_NAME;
 
-// 🚀 HÀM UPLOAD FILE LÊN S3
+// UPLOAD FILE LÊN S3
 async function uploadToS3(localFilePath, fileName, subFolder) {
     const fileStream = fs.createReadStream(localFilePath);
     
@@ -214,7 +202,7 @@ async function uploadToS3(localFilePath, fileName, subFolder) {
         await s3Client.send(new PutObjectCommand(uploadParams));
         return `${process.env.S3_ENDPOINT}/${BUCKET_NAME}/images/${subFolder}/${fileName}`;
     } catch (err) {
-        console.error(`[S3 ERROR] Lỗi up file ${fileName}:`, err);
+        logger.error(`[S3 ERROR] Lỗi up file ${fileName}:`, err);
         throw err;
     }
 }
@@ -227,7 +215,7 @@ const PYTHON_AI_URL = process.env.PYTHON_AI_URL;
 // ========================================================
 app.post('/api/analyze-pcb', upload.single('image'), async (req, res) => {
     if (!req.file) {
-        writeLog("[CẢNH BÁO] Nhận yêu cầu nhưng không tìm thấy tệp ảnh gửi lên.");
+        logger.warn("Nhận yêu cầu nhưng không tìm thấy tệp ảnh gửi lên.");
         return res.status(400).json({ success: false, message: 'Không nhận được ảnh' });
     }
 
@@ -236,22 +224,20 @@ app.post('/api/analyze-pcb', upload.single('image'), async (req, res) => {
     
     const deviceId = req.headers['x-device-id'] || req.body.device_id;
     if (!deviceId) {
-    writeLog("[LỖI] Thiếu device_id trong request ảnh");
+    logger.error("Thiếu device_id trong request ảnh");
     return res.status(400).json({ success: false, message: 'Thiếu device_id' });
 }
     const sessionId = req.body.session_id || 1;
 
-    writeLog(`[YÊU CẦU MỚI] Device: ${deviceId} | File: ${originalFileName} -> Đang gửi sang Python AI...`);
+    logger.info(`[YÊU CẦU MỚI] Device: ${deviceId} | File: ${originalFileName} -> Đang gửi sang Python AI...`);
     const startTime = Date.now();
 
     try {
         const aiResponse = await axios.post(PYTHON_AI_URL, { image_path: originalLocalPath });
         const pythonResult = aiResponse.data;
-
+        const isPassed = pythonResult.is_passed;
         const faultsDetected = pythonResult.faults || [];
-        const isPassed = faultsDetected.length === 0;
         const statusText = isPassed ? "Đạt (Passed)" : "Không Đạt (Failed)";
-        
         const processedFileName = pythonResult.processed_image_name;
         const processedLocalPath = path.join(__dirname, 'uploads', processedFileName);
 
@@ -261,21 +247,24 @@ app.post('/api/analyze-pcb', upload.single('image'), async (req, res) => {
 
         res.json({
             success: pythonResult.success,
-            pcb_info: `YOLOv10_ANALYZED_WARM`,
+            pcb_info: `Kết quả phân tích: ${statusText}`,
             processing_time: processTime,
             status: statusText,
             is_passed: isPassed,
-            result_image_url: localImageUrl, 
+            result_image_url: localImageUrl,
             faults: faultsDetected 
         });
 
-        writeLog(`[THÀNH CÔNG] Đã phản hồi Client trong ${processTime}. Bắt đầu xử lý ngầm (S3 + DB)...`);
+        logger.info(`[THÀNH CÔNG] Đã phản hồi Client trong ${processTime}. Bắt đầu xử lý ngầm (S3 + DB)...`);
+
+        const io = req.app.get('socketio');
 
         (async () => {
             try {
                 let originalS3Url = "";
                 let resultS3Url = "";
 
+                // 1. Upload lên S3
                 if (originalFileName === processedFileName) {
                     originalS3Url = await uploadToS3(originalLocalPath, originalFileName, 'original');
                     resultS3Url = originalS3Url; 
@@ -288,6 +277,7 @@ app.post('/api/analyze-pcb', upload.single('image'), async (req, res) => {
                     resultS3Url = url2;
                 }
 
+                // 2. Lưu Database
                 const [insertHistory] = await db.query(
                     `INSERT INTO scan_history (session_id, device_id, original_image, result_image, is_passed, processing_time) 
                      VALUES (?, ?, ?, ?, ?, ?)`,
@@ -318,18 +308,19 @@ app.post('/api/analyze-pcb', upload.single('image'), async (req, res) => {
                     if (fs.existsSync(processedLocalPath) && originalLocalPath !== processedLocalPath) {
                         fs.unlinkSync(processedLocalPath);
                     }
-                    writeLog(`[BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file ${originalFileName}`);
+                    logger.info(`[BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file ${originalFileName}`);
                 }, 5000);
 
+
             } catch (bgError) {
-                writeLog(`[LỖI BACKGROUND] Xử lý ngầm thất bại file ${originalFileName}: ${bgError.message}`);
+                logger.error(`[LỖI BACKGROUND] Xử lý ngầm thất bại file ${originalFileName}: ${bgError.message}`, { file: originalFileName, error: bgError });
             }
         })();
 
     } catch (error) {
         const processTime = (Date.now() - startTime) + "ms";
         if (fs.existsSync(originalLocalPath)) fs.unlinkSync(originalLocalPath);
-        writeLog(`[LỖI XỬ LÝ] Chi tiết: ${error.message}`);
+        logger.error(`[LỖI XỬ LÝ] Chi tiết: ${error.message}`, { error });
         
         if (!res.headersSent) {
             return res.status(500).json({ success: false, message: 'Lỗi trong quá trình AI phân tích.' });
@@ -347,14 +338,14 @@ setInterval(async () => {
              WHERE end_time IS NULL AND last_activity < ?`,
             [thirtyMinutesAgo]
         );
-        console.log("[CLEANUP] Đã tự động đóng các phiên quá hạn.");
+        logger.info("[CLEANUP] Đã tự động đóng các phiên quá hạn.");
     } catch (e) {
-        console.error("Lỗi dọn dẹp phiên:", e);
+        logger.error("Lỗi dọn dẹp phiên:", e);
     }
 }, 30 * 1000);
 
 app.listen(PORT, '0.0.0.0', () => {
-    writeLog(`================================================================`);
-    writeLog(`[KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:${PORT}`);
-    writeLog(`================================================================`);
+    logger.info(`================================================================`);
+    logger.info(`[KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:${PORT}`);
+    logger.info(`================================================================`);
 });

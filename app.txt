@@ -1,0 +1,1525 @@
+2026-07-09 14:37:31 [INFO]: ================================================================
+2026-07-09 14:37:31 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 14:37:31 [INFO]: ================================================================
+2026-07-09 14:37:31 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 14:37:35 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582655930.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:36 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 100ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:39 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582659241.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:39 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 64ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:40 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582660882.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:40 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 64ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582661172.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582661202.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 76ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 130ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582661373.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:41 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582655930.jpg
+2026-07-09 14:37:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 72ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582661525.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 72ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582661656.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 67ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582661792.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 75ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:42 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582662958.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:43 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 58ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:43 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582663099.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:43 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 61ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:43 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582663259.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:43 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 60ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:43 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582663406.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:43 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 73ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:43 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582663568.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:43 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 63ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:43 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582663708.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:43 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 61ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:43 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582663863.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:43 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 62ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:44 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582663990.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:44 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 60ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:44 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582664169.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:44 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 58ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:44 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582664327.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:44 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 62ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:44 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582664466.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:44 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 59ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:44 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582664604.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:44 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582659241.jpg
+2026-07-09 14:37:44 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 66ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:44 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582664734.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:44 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 75ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:44 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582664906.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:45 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 64ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:45 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582665045.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:45 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 99ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:45 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582665198.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:45 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 92ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:45 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582665336.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:45 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 83ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:45 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783582665460.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:37:45 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 63ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:37:46 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582660882.jpg
+2026-07-09 14:37:46 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582661172.jpg
+2026-07-09 14:37:46 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582661373.jpg
+2026-07-09 14:37:46 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582661202.jpg
+2026-07-09 14:37:47 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582661525.jpg
+2026-07-09 14:37:47 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582661656.jpg
+2026-07-09 14:37:47 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582661792.jpg
+2026-07-09 14:37:48 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582663099.jpg
+2026-07-09 14:37:48 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582663259.jpg
+2026-07-09 14:37:48 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582662958.jpg
+2026-07-09 14:37:49 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582663708.jpg
+2026-07-09 14:37:49 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582663406.jpg
+2026-07-09 14:37:49 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582663568.jpg
+2026-07-09 14:37:49 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582663990.jpg
+2026-07-09 14:37:49 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582663863.jpg
+2026-07-09 14:37:49 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582664169.jpg
+2026-07-09 14:37:49 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582664466.jpg
+2026-07-09 14:37:49 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582664327.jpg
+2026-07-09 14:37:50 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582664734.jpg
+2026-07-09 14:37:50 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582664604.jpg
+2026-07-09 14:37:50 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582664906.jpg
+2026-07-09 14:37:50 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582665045.jpg
+2026-07-09 14:37:50 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582665198.jpg
+2026-07-09 14:37:50 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582665336.jpg
+2026-07-09 14:37:50 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783582665460.jpg
+2026-07-09 14:38:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:38:31 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:44:58 [INFO]: ================================================================
+2026-07-09 14:44:58 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 14:44:58 [INFO]: ================================================================
+2026-07-09 14:44:58 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 14:45:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:45:29 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783583129128.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:45:29 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 80ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:45:34 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783583129128.jpg
+2026-07-09 14:45:44 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783583144594.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:45:44 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 61ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:45:49 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783583144594.jpg
+2026-07-09 14:45:54 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783583154913.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:45:54 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 64ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:45:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:46:00 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783583154913.jpg
+2026-07-09 14:46:02 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783583162525.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:46:02 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 61ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:46:07 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783583162525.jpg
+2026-07-09 14:46:10 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783583170464.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:46:10 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 66ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:46:15 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783583170464.jpg
+2026-07-09 14:46:18 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783583178927.jpg -> Đang gửi sang Python AI...
+2026-07-09 14:46:19 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 59ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 14:46:24 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783583178927.jpg
+2026-07-09 14:46:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:46:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:47:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:47:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:48:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:48:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:49:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:49:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:50:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:50:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:51:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:51:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:52:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:52:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:53:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:53:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:54:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:54:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:55:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:55:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:56:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:56:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:57:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:57:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:58:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:58:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:59:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 14:59:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:00:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:00:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:01:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:01:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:02:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:02:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:03:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:03:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:04:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:04:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:05:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:05:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:06:10 [INFO]: Header nhận được:
+2026-07-09 15:06:10 [INFO]: Body nhận được:
+2026-07-09 15:06:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:06:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:07:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:07:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:08:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:08:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:09:04 [INFO]: Header nhận được:
+2026-07-09 15:09:04 [INFO]: Body nhận được:
+2026-07-09 15:09:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:09:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:10:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:10:33 [INFO]: Header nhận được:
+2026-07-09 15:10:33 [INFO]: Body nhận được:
+2026-07-09 15:10:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:11:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:11:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:12:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:12:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:13:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:13:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:14:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:14:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:15:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:15:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:16:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:16:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:17:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:17:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:18:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:18:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:19:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:19:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:20:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:20:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:21:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:21:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:22:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:22:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:23:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:23:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:24:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:24:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:25:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:25:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:26:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:26:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:27:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:27:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:28:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:28:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:29:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:29:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:30:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:30:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:31:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:31:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:32:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:32:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:33:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:33:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:34:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:34:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:35:10 [INFO]: ================================================================
+2026-07-09 15:35:10 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 15:35:10 [INFO]: ================================================================
+2026-07-09 15:35:10 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 15:35:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:36:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:36:28 [INFO]: ================================================================
+2026-07-09 15:36:28 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 15:36:28 [INFO]: ================================================================
+2026-07-09 15:36:28 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 15:36:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:37:28 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:37:58 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:38:06 [INFO]: ================================================================
+2026-07-09 15:38:06 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 15:38:06 [INFO]: ================================================================
+2026-07-09 15:38:06 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 15:38:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:39:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:39:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:40:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:40:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:41:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:41:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:42:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:42:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:43:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:43:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:44:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:44:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:45:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:45:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:46:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:46:20 [INFO]: ================================================================
+2026-07-09 15:46:20 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 15:46:20 [INFO]: ================================================================
+2026-07-09 15:46:20 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 15:46:27 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783586787007.jpg -> Đang gửi sang Python AI...
+2026-07-09 15:46:28 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 1227ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 15:46:33 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783586787007.jpg
+2026-07-09 15:46:50 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:47:10 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783586830028.jpg -> Đang gửi sang Python AI...
+2026-07-09 15:47:10 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 76ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 15:47:15 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783586830028.jpg
+2026-07-09 15:47:20 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:47:50 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:48:20 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:48:50 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:49:20 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:49:50 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:50:31 [INFO]: ================================================================
+2026-07-09 15:50:31 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 15:50:31 [INFO]: ================================================================
+2026-07-09 15:50:31 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 15:50:39 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783587039096.jpg -> Đang gửi sang Python AI...
+2026-07-09 15:50:39 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 81ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 15:50:44 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783587039096.jpg
+2026-07-09 15:51:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:51:09 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783587069100.jpg -> Đang gửi sang Python AI...
+2026-07-09 15:51:09 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 70ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 15:51:10 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783587070099.jpg -> Đang gửi sang Python AI...
+2026-07-09 15:51:10 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 70ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 15:51:14 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783587069100.jpg
+2026-07-09 15:51:15 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783587070099.jpg
+2026-07-09 15:51:19 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783587079482.jpg -> Đang gửi sang Python AI...
+2026-07-09 15:51:19 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 83ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 15:51:24 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783587079482.jpg
+2026-07-09 15:51:31 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:52:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:52:31 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:53:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:53:31 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:54:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:54:31 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:55:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:55:31 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:56:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:56:31 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:56:59 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783587419799.jpg -> Đang gửi sang Python AI...
+2026-07-09 15:56:59 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 60ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 15:57:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:57:05 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783587419799.jpg
+2026-07-09 15:57:31 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:58:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:58:31 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:59:01 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 15:59:19 [INFO]: ================================================================
+2026-07-09 15:59:19 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 15:59:19 [INFO]: ================================================================
+2026-07-09 15:59:19 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 15:59:21 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783587561589.jpg -> Đang gửi sang Python AI...
+2026-07-09 15:59:21 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 74ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 15:59:26 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783587561589.jpg
+2026-07-09 15:59:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:00:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:00:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:01:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:01:48 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783587708263.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:01:48 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 89ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:01:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:01:53 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783587708263.jpg
+2026-07-09 16:02:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:02:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:03:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:03:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:04:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:04:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:05:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:05:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:06:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:06:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:07:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:07:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:07:50 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783588070869.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:07:50 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 75ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:07:56 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783588070869.jpg
+2026-07-09 16:08:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:08:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:09:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:09:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:10:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:10:49 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:11:19 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:11:36 [INFO]: ================================================================
+2026-07-09 16:11:36 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 16:11:36 [INFO]: ================================================================
+2026-07-09 16:11:36 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 16:12:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:12:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:13:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:13:36 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:14:06 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:14:35 [INFO]: ================================================================
+2026-07-09 16:14:35 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 16:14:35 [INFO]: ================================================================
+2026-07-09 16:14:35 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 16:18:00 [INFO]: ================================================================
+2026-07-09 16:18:00 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 16:18:00 [INFO]: ================================================================
+2026-07-09 16:18:00 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 16:18:30 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:19:00 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:19:30 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:19:54 [INFO]: ================================================================
+2026-07-09 16:19:54 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 16:19:54 [INFO]: ================================================================
+2026-07-09 16:19:54 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 16:20:22 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783588822730.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:20:22 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 88ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:20:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:20:28 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783588822730.jpg
+2026-07-09 16:20:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:21:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:21:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:22:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:22:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:23:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:23:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:24:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:24:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:25:14 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783589114440.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:25:15 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 1034ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:25:20 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783589114440.jpg
+2026-07-09 16:25:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:25:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:26:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:26:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:27:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:27:38 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783589258246.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:27:38 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 83ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:27:43 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783589258246.jpg
+2026-07-09 16:27:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:28:15 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783589295160.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:28:16 [ERROR]: [LỖI XỬ LÝ] Chi tiết: Request failed with status code 500
+2026-07-09 16:28:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:28:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:29:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:29:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:30:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:30:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:31:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:31:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:32:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:32:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:33:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:33:45 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783589625880.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:33:46 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 1083ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:33:52 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783589625880.jpg
+2026-07-09 16:33:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:34:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:34:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:35:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:35:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:36:24 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783589784278.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:36:24 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 64ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:36:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:36:29 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783589784278.jpg
+2026-07-09 16:36:38 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783589798572.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:36:39 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 915ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:36:44 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783589798572.jpg
+2026-07-09 16:36:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:37:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:37:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:38:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:38:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:39:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:39:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:40:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:40:40 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783590040587.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:40:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 858ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:40:46 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783590040587.jpg
+2026-07-09 16:40:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:41:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:41:37 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783590097329.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:41:37 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 61ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:41:42 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783590097329.jpg
+2026-07-09 16:41:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:42:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:42:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:43:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:43:54 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:44:24 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:44:43 [INFO]: ================================================================
+2026-07-09 16:44:43 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 16:44:43 [INFO]: ================================================================
+2026-07-09 16:44:43 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 16:45:13 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:45:43 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:46:10 [INFO]: ================================================================
+2026-07-09 16:46:10 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 16:46:10 [INFO]: ================================================================
+2026-07-09 16:46:10 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 16:46:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:46:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783590401713.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:46:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 84ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:46:47 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783590401713.jpg
+2026-07-09 16:47:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:47:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:48:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:48:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:49:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:49:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:50:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:50:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:51:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:51:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:52:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:52:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:53:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:53:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:54:05 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783590845453.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:54:06 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 1027ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:54:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:54:11 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783590845453.jpg
+2026-07-09 16:54:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:54:58 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783590898318.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:54:58 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 60ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:55:03 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783590898318.jpg
+2026-07-09 16:55:10 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:55:40 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:55:46 [INFO]: ================================================================
+2026-07-09 16:55:46 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 16:55:46 [INFO]: ================================================================
+2026-07-09 16:55:46 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 16:55:49 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783590949624.jpg -> Đang gửi sang Python AI...
+2026-07-09 16:55:49 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 88ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 16:55:55 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783590949624.jpg
+2026-07-09 16:56:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:56:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:57:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:57:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:58:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:58:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:59:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 16:59:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:00:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:00:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:01:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:01:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:02:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:02:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:03:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:03:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:04:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:04:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:05:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:05:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:06:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:06:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:07:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:07:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:08:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:08:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:09:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:09:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:10:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:10:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:11:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:11:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:12:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:12:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:13:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:13:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:14:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:14:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:15:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:15:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:16:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:16:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:17:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:17:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:18:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:18:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:19:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:19:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:20:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:20:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:21:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:21:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:22:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:22:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:23:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:23:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:24:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:24:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:25:02 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783592702499.jpg -> Đang gửi sang Python AI...
+2026-07-09 17:25:02 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 91ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 17:25:07 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783592702499.jpg
+2026-07-09 17:25:09 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783592709334.jpg -> Đang gửi sang Python AI...
+2026-07-09 17:25:09 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 83ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 17:25:14 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783592709334.jpg
+2026-07-09 17:25:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:25:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:26:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:26:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:27:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:27:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:28:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:28:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:29:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:29:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:30:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:30:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:31:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:31:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:32:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:32:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:33:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:33:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:34:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:34:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:35:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:35:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:36:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:36:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:37:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:37:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:37:49 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783593469650.jpg -> Đang gửi sang Python AI...
+2026-07-09 17:37:49 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 78ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 17:37:54 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783593469650.jpg
+2026-07-09 17:38:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:38:38 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783593518117.jpg -> Đang gửi sang Python AI...
+2026-07-09 17:38:38 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 75ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 17:38:43 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783593518117.jpg
+2026-07-09 17:38:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:39:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:39:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:40:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:40:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:41:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:41:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:42:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:42:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:43:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:43:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:44:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:44:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:45:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:45:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:46:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:46:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:47:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:47:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:48:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:48:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:49:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:49:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:50:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:50:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:51:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:51:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:52:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:52:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:53:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:53:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:54:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:54:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:55:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:55:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:56:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:56:37 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783594597825.jpg -> Đang gửi sang Python AI...
+2026-07-09 17:56:37 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 83ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 17:56:43 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783594597825.jpg
+2026-07-09 17:56:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:57:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:57:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:58:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:58:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:59:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 17:59:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:00:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:00:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:01:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:01:26 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783594886885.jpg -> Đang gửi sang Python AI...
+2026-07-09 18:01:27 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 94ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 18:01:32 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783594886885.jpg
+2026-07-09 18:01:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:02:14 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783594934512.jpg -> Đang gửi sang Python AI...
+2026-07-09 18:02:14 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 72ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 18:02:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:02:19 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783594934512.jpg
+2026-07-09 18:02:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:03:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:03:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:04:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:04:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:05:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:05:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:06:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:06:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:07:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:07:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:08:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:08:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:09:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:09:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:10:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:10:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:11:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:11:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:12:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:12:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:13:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:13:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:14:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:14:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:15:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:15:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:16:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:16:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:17:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:17:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:18:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:18:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:19:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:19:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:20:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:20:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:21:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:21:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:22:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:22:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:23:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:23:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:24:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:24:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:25:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:25:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:26:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:26:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:27:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:27:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:28:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:28:18 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783596498711.jpg -> Đang gửi sang Python AI...
+2026-07-09 18:28:18 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 115ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 18:28:21 [INFO]: Header nhận được:
+2026-07-09 18:28:21 [INFO]: Body nhận được:
+2026-07-09 18:28:24 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783596498711.jpg
+2026-07-09 18:28:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:29:15 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783596555301.jpg -> Đang gửi sang Python AI...
+2026-07-09 18:29:15 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 88ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 18:29:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:29:20 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783596555301.jpg
+2026-07-09 18:29:39 [INFO]: Header nhận được:
+2026-07-09 18:29:39 [INFO]: Body nhận được:
+2026-07-09 18:29:45 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783596585649.jpg -> Đang gửi sang Python AI...
+2026-07-09 18:29:45 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 107ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 18:29:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:29:51 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783596585649.jpg
+2026-07-09 18:30:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:30:46 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783596646069.jpg -> Đang gửi sang Python AI...
+2026-07-09 18:30:46 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 97ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 18:30:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:30:51 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783596646069.jpg
+2026-07-09 18:31:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:31:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:31:58 [INFO]: Header nhận được:
+2026-07-09 18:31:58 [INFO]: Body nhận được:
+2026-07-09 18:32:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:32:33 [INFO]: Header nhận được:
+2026-07-09 18:32:33 [INFO]: Body nhận được:
+2026-07-09 18:32:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:33:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:33:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:33:51 [INFO]: Header nhận được:
+2026-07-09 18:33:51 [INFO]: Body nhận được:
+2026-07-09 18:34:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:34:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:35:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:35:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:36:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:36:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:37:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:37:46 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:38:16 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:41:52 [INFO]: ================================================================
+2026-07-09 18:41:52 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 18:41:52 [INFO]: ================================================================
+2026-07-09 18:41:52 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 18:41:56 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783597316727.jpg -> Đang gửi sang Python AI...
+2026-07-09 18:41:56 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 95ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 18:41:57 [INFO]: [SOCKET] Đã đẩy link S3 về cho thiết bị unknown_device
+2026-07-09 18:42:02 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783597316727.jpg
+2026-07-09 18:42:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:42:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:43:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:43:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:44:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:44:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:45:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:45:49 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783597549651.jpg -> Đang gửi sang Python AI...
+2026-07-09 18:45:49 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 76ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-09 18:45:50 [INFO]: [SOCKET] Đã đẩy link S3 về cho thiết bị unknown_device
+2026-07-09 18:45:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:45:55 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783597549651.jpg
+2026-07-09 18:46:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:46:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:47:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:47:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:48:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:48:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:49:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:49:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:50:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:50:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:51:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:51:52 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:52:22 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:52:26 [INFO]: ================================================================
+2026-07-09 18:52:26 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-09 18:52:26 [INFO]: ================================================================
+2026-07-09 18:52:26 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-09 18:52:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:53:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:53:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:54:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:54:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:55:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:55:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:56:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:56:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:57:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:57:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:58:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:58:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:59:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 18:59:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:00:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:00:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:01:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:01:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:02:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:02:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:03:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:03:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:04:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:04:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:05:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:05:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:06:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:06:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:07:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:07:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:08:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:08:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:09:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:09:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:10:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:10:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:11:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:11:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:12:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:12:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:13:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:13:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:14:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:14:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:15:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:15:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:16:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:16:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:17:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:17:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:18:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:18:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:19:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:19:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:20:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:20:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:21:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:21:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:22:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:22:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:23:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:23:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:24:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:24:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:25:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:25:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:26:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:26:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:27:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:27:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:28:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:28:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:29:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:29:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:30:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:30:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:31:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:31:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:32:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:32:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:33:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:33:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:34:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:34:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:35:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:35:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:36:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:36:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:37:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:37:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:38:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:38:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:39:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:39:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:40:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:40:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:41:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:41:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:42:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:42:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:43:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:43:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:44:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:44:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:45:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:45:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:46:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:46:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:47:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:47:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:48:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:48:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:49:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:49:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:50:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:50:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:51:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:51:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:52:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:52:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:53:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:53:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:54:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:54:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:55:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:55:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:56:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:56:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:57:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:57:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:58:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:58:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:59:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 19:59:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:00:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:00:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:01:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:01:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:02:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:02:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:03:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:03:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:04:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:04:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:05:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:05:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:06:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:06:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:07:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:07:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:08:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:08:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:09:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:09:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:10:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:10:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:11:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:11:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:12:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:12:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:13:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:13:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:14:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:14:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:15:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:15:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:16:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:16:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:17:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:17:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:18:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:18:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:19:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:19:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:20:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:20:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:21:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:21:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:22:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:22:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:23:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:23:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:24:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:24:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:25:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:25:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:26:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:26:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:27:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:27:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:28:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:28:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:29:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:29:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:30:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:30:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:31:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:31:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:32:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:32:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:33:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:33:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:34:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:34:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:35:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:35:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:36:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:36:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:37:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:37:56 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:38:26 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:38:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:39:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:39:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:40:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:40:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:41:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:41:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:42:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:42:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:43:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:43:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:44:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:44:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:45:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:45:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:46:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:46:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:47:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:47:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:48:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:48:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:49:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:49:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:50:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:50:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:51:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:51:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:52:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:52:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:53:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:53:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:54:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:54:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:55:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:55:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:56:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:56:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:57:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:57:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:58:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:58:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:59:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 20:59:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:00:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:00:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:01:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:01:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:02:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:02:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:03:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:03:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:04:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:04:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:05:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:05:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:06:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:06:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:07:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:07:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:08:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:08:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:09:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:09:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:10:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:10:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:11:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:11:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:12:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:12:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:13:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:13:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:14:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:14:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:15:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:15:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:16:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:16:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:17:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:17:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:18:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:18:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:19:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:19:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:20:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:20:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:21:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:21:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:22:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:22:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:23:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:23:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:24:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:24:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:25:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:25:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:26:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:26:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:27:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:27:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:28:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:28:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:29:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:29:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:30:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:30:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:31:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:31:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:32:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:32:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:33:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:33:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:34:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:34:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:35:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:35:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:36:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:36:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:37:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:37:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:38:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:38:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:39:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:39:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:40:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:40:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:41:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:41:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:42:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:42:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:43:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:43:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:44:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:44:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:45:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:45:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:46:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:46:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:47:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:47:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:48:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:48:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:49:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:49:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:50:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:50:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:51:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:51:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:52:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:52:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:53:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:53:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:54:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:54:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:55:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:55:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:56:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:56:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:57:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:57:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:58:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:58:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:59:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 21:59:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:00:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:00:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:01:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:01:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:02:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:02:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:03:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:03:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:04:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:04:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:05:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:05:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:06:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:06:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:07:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:07:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:08:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:08:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:09:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:09:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:10:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:10:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:11:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:11:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:12:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:12:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:13:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:13:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:14:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:14:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:15:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:15:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:16:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:16:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:17:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:17:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:18:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:18:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:19:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:19:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:20:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:20:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:21:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:21:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:22:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:22:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:23:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:23:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:24:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:24:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:25:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:25:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:26:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:26:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:27:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:27:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:28:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:28:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:29:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:29:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:30:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:30:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:31:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:31:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:32:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:32:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:33:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:33:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:34:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:34:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:35:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:35:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:36:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:36:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:37:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:37:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:38:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:38:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:39:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:39:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:40:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:40:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:41:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:41:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:42:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:42:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:43:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:43:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:44:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:44:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:45:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:45:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:46:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:46:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:47:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:47:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:48:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:48:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:49:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:49:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:50:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:50:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:51:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:51:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:52:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:52:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:53:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:53:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:54:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:54:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:55:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:55:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:56:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:56:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:57:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:57:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:58:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:58:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:59:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 22:59:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:00:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:00:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:01:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:01:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:02:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:02:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:03:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:03:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:04:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:04:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:05:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:05:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:06:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:06:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:07:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:07:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:08:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:08:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:09:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:09:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:10:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:10:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:11:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:11:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:12:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:12:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:13:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:13:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:14:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:14:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:15:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:15:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:16:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:16:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:17:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:17:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:18:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:18:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:19:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:19:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:20:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:20:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:21:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:21:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:22:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:22:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:23:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:23:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:24:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:24:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:25:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:25:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:26:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:26:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:27:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:27:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:28:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:28:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:29:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:29:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:30:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:30:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:31:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:31:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:32:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:32:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:33:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:33:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:34:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:34:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:35:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:35:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:36:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:36:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:37:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:37:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:38:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:38:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:39:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:39:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:40:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:40:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:41:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:41:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:42:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:42:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:43:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:43:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:44:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:44:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:45:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:45:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:46:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:46:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:47:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:47:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:48:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:48:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:49:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:49:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:50:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:50:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:51:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:51:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:52:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:52:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:53:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:53:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:54:27 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-09 23:54:57 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:05:48 [INFO]: ================================================================
+2026-07-10 04:05:48 [INFO]: [KHỞI ĐỘNG] Server Node.js đang chạy tại cổng http://0.0.0.0:3000
+2026-07-10 04:05:48 [INFO]: ================================================================
+2026-07-10 04:05:48 [INFO]: [DATABASE] Kết nối MySQL thành công!
+2026-07-10 04:06:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:06:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:07:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:07:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:08:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:08:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:09:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:09:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:10:14 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631414241.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:15 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 1646ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:10:21 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631414241.jpg
+2026-07-10 04:10:30 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631429998.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:30 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 63ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:33 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631433118.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:33 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 67ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:35 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631429998.jpg
+2026-07-10 04:10:38 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631433118.jpg
+2026-07-10 04:10:39 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631439199.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:39 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 95ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:40 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631440198.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:40 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 71ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631441030.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 75ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631441979.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:42 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 68ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:43 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631443036.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:43 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 72ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:44 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631439199.jpg
+2026-07-10 04:10:45 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631445210.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:45 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 65ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:45 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631440198.jpg
+2026-07-10 04:10:46 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631446181.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:46 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 93ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:46 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631441030.jpg
+2026-07-10 04:10:47 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631447013.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:10:47 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 66ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:10:47 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631441979.jpg
+2026-07-10 04:10:48 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631443036.jpg
+2026-07-10 04:10:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:10:50 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631445210.jpg
+2026-07-10 04:10:51 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631446181.jpg
+2026-07-10 04:10:52 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631447013.jpg
+2026-07-10 04:11:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:11:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:12:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:12:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:13:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:13:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:14:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:14:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:15:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:15:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:16:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:16:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:17:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:17:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:18:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:18:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:19:08 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783631948424.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:19:08 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 82ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:19:13 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783631948424.jpg
+2026-07-10 04:19:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:19:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:20:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:20:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:21:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:21:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:22:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:22:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:23:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:23:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:24:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:24:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:25:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:25:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:26:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:26:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:27:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:27:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:28:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:28:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:29:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:29:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:30:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:30:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:30:52 [INFO]: Header nhận được:
+2026-07-10 04:30:52 [INFO]: Body nhận được:
+2026-07-10 04:31:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:31:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:32:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:32:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:33:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:33:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:34:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:34:32 [INFO]: Header nhận được:
+2026-07-10 04:34:32 [INFO]: Body nhận được:
+2026-07-10 04:34:41 [INFO]: [YÊU CẦU MỚI] Device: unknown_device | File: 1783632881406.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:34:41 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 72ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:34:46 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783632881406.jpg
+2026-07-10 04:34:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:35:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:35:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:36:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:36:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:37:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:37:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:38:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:38:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:39:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:39:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:40:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:40:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:41:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:41:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:42:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:42:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:43:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:43:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:44:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:44:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:45:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:45:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:46:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:46:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:47:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:47:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:48:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:48:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:49:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:49:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:50:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:50:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:51:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:51:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:52:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:52:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:53:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:53:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:54:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:54:22 [INFO]: Header nhận được:
+2026-07-10 04:54:22 [INFO]: Body nhận được:
+2026-07-10 04:54:26 [INFO]: [YÊU CẦU MỚI] Device: BE2A.250530.026.F3 | File: 1783634066098.jpg -> Đang gửi sang Python AI...
+2026-07-10 04:54:26 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 71ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-10 04:54:31 [INFO]: [BACKGROUND] Đã hoàn tất đồng bộ S3 & Database cho file 1783634066098.jpg
+2026-07-10 04:54:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:55:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:55:48 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
+2026-07-10 04:56:18 [INFO]: [CLEANUP] Đã tự động đóng các phiên quá hạn.
