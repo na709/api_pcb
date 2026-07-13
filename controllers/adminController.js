@@ -2,6 +2,8 @@ const jwt = require('jsonwebtoken');
 const bcrypt = require('bcryptjs');
 const db = require('../config/db');
 
+
+
 exports.login = async (req, res) => {
     const { username, password } = req.body;
 

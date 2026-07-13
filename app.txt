@@ -3545,3 +3545,79 @@
 2026-07-12 01:19:35 [INFO]: Received request for start session
 2026-07-12 01:25:26 [INFO]: Received request for start session
 2026-07-12 01:32:29 [INFO]: Received request for start session
+2026-07-12 01:57:19 [INFO]: Received request for start session
+2026-07-12 01:57:19 [WARN]: Request bị từ chối: Thiếu device_id
+2026-07-12 01:59:43 [INFO]: Received request for start session
+2026-07-12 01:59:43 [WARN]: Request bị từ chối: Thiếu device_id
+2026-07-12 01:59:52 [INFO]: [YÊU CẦU MỚI] Device: BE2A.250530.026.F3 | File: 1783796392007.jpg -> Đang gửi sang Python AI...
+2026-07-12 01:59:52 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 152ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-12 02:03:33 [INFO]: [YÊU CẦU MỚI] Device: BE2A.250530.026.F3 | File: 1783796613325.jpg -> Đang gửi sang Python AI...
+2026-07-12 02:03:33 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 81ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-12 02:05:58 [INFO]: [YÊU CẦU MỚI] Device: BE2A.250530.026.F3 | File: 1783796758382.jpg -> Đang gửi sang Python AI...
+2026-07-12 02:05:58 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 82ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-12 02:08:17 [INFO]: [YÊU CẦU MỚI] Device: BE2A.250530.026.F3 | File: 1783796897641.jpg -> Đang gửi sang Python AI...
+2026-07-12 02:08:17 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 77ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-12 02:35:19 [INFO]: Received request for start session
+2026-07-12 02:38:24 [INFO]: Received request for start session
+2026-07-12 02:38:31 [INFO]: [YÊU CẦU MỚI] Device: BE2A.250530.026.F3 | File: 1783798711769.jpg -> Đang gửi sang Python AI...
+2026-07-12 02:38:31 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 97ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-12 02:42:00 [INFO]: Received request for start session
+2026-07-12 02:48:03 [INFO]: Received request for start session
+2026-07-12 02:49:33 [INFO]: Received request for start session
+2026-07-12 02:51:59 [INFO]: Received request for start session
+2026-07-12 02:55:06 [INFO]: Received request for start session
+2026-07-12 02:59:14 [INFO]: Received request for start session
+2026-07-12 03:03:37 [INFO]: Received request for start session
+2026-07-12 03:04:48 [INFO]: Received request for start session
+2026-07-12 03:07:42 [INFO]: Received request for start session
+2026-07-12 03:30:55 [INFO]: [YÊU CẦU MỚI] Device: BE2A.250530.026.F3 | File: 1783801855157.jpg -> Đang gửi sang Python AI...
+2026-07-12 03:30:55 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 92ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-12 03:51:00 [INFO]: Received request for start session
+2026-07-12 04:49:53 [INFO]: Received request for start session
+2026-07-12 05:19:03 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:22:43 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:27:43 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:31:29 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:36:08 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:36:45 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:41:11 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:42:11 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:45:22 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:51:04 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:51:21 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:56:02 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:56:14 [INFO]: Server chạy tại cổng 3000
+2026-07-12 05:58:20 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:02:13 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:07:07 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:11:54 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:13:08 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:21:00 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:22:50 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:25:48 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:28:38 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:29:01 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:30:09 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:35:11 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:36:20 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:37:35 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:38:01 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:38:21 [INFO]: Server chạy tại cổng 3000
+2026-07-12 06:53:23 [INFO]: Received request for start session
+2026-07-12 06:55:38 [INFO]: Received request for start session
+2026-07-12 06:57:19 [INFO]: Received request for start session
+2026-07-12 07:02:26 [INFO]: Received request for start session
+2026-07-12 07:06:31 [INFO]: Received request for start session
+2026-07-12 07:12:32 [INFO]: Received request for start session
+2026-07-12 07:15:33 [INFO]: Received request for start session
+2026-07-12 07:18:54 [INFO]: Server chạy tại cổng 3000
+2026-07-12 08:43:22 [INFO]: Server chạy tại cổng 3000
+2026-07-12 09:10:03 [INFO]: Received request for start session
+2026-07-12 09:28:11 [INFO]: Received request for start session
+2026-07-12 09:50:03 [INFO]: Received request for start session
+2026-07-13 05:20:10 [INFO]: Received request for start session
+2026-07-13 05:26:42 [INFO]: [YÊU CẦU MỚI] Device: BE2A.250530.026.F3 | File: 1783895202900.jpg -> Đang gửi sang Python AI...
+2026-07-13 05:26:43 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 242ms. Bắt đầu xử lý ngầm (S3 + DB)...
+2026-07-13 07:15:18 [INFO]: Server chạy tại cổng 3000
+2026-07-13 08:16:45 [INFO]: [YÊU CẦU MỚI] Device: BE2A.250530.026.F3 | File: 1783905405883.jpg -> Đang gửi sang Python AI...
+2026-07-13 08:16:46 [INFO]: [THÀNH CÔNG] Đã phản hồi Client trong 100ms. Bắt đầu xử lý ngầm (S3 + DB)...

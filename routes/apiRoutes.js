@@ -2,6 +2,7 @@ const express = require('express');
 const router = express.Router();
 const upload = require('../middleware/upload');
 const pcbController = require('../controllers/pcbController');
+const faultController = require('../controllers/faultController');
 const db = require('../config/db');
 const logger = require('../config/logger');
 
@@ -9,6 +10,8 @@ const logger = require('../config/logger');
 const adminRoutes = require('./adminRoutes');
 router.use('/admin', adminRoutes);
 
+//fault detail route
+router.get('/fault-detail/:history_id', faultController.getFaultDetail);
 
 // Session Routes
 router.post('/sessions/start', async (req, res) => { 

@@ -19,7 +19,7 @@ if device == "cuda":
     torch.backends.cudnn.deterministic = True
 logging.info(f"Cấu hình thiết bị: {device.upper()}")
 
-# Nạp mô hình lên thiết bị
+
 model = YOLO("best.pt") 
 logging.info(f"Đã nạp mô hình lên thiết bị: {device.upper()}")
 
@@ -42,7 +42,7 @@ def predict():
         filename = os.path.basename(image_path)
         upload_dir = os.path.dirname(image_path) 
         
-        # Luôn định nghĩa tên ảnh kết quả
+
         processed_image_name = f"processed_{filename}"
         save_path = os.path.join(upload_dir, processed_image_name)
 
