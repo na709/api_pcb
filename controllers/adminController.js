@@ -8,13 +8,13 @@ exports.login = async (req, res) => {
     const { username, password } = req.body;
 
     try {
-        // 1. Tìm admin
+        // find admin
         const [admins] = await db.execute('SELECT * FROM admin_accounts WHERE username = ?', [username]);
         if (admins.length === 0) return res.status(401).json({ message: "Sai tài khoản hoặc mật khẩu" });
 
         const admin = admins[0];
 
-        // 2. Kiểm tra mật khẩu (Sử dụng bcrypt)
+        // 2. check password
         const isMatch = await bcrypt.compare(password, admin.password_hash);
         if (!isMatch) return res.status(401).json({ message: "Sai tài khoản hoặc mật khẩu" });
 
@@ -23,12 +23,12 @@ exports.login = async (req, res) => {
             [admin.id]
         );
 
-        // 3. Tạo cặp Token
+        // 3. tạo token
         const accessToken = jwt.sign({ id: admin.id, role: 'admin' }, process.env.ACCESS_SECRET, { expiresIn: '15m' });
         const refreshToken = jwt.sign({ id: admin.id }, process.env.REFRESH_SECRET, { expiresIn: '7d' });
 
-        // 4. Lưu Refresh Token vào database
-        const expiresAt = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000); // 7 ngày
+        // 4. lưu token có giá trị 1 ngày
+        const expiresAt = new Date(Date.now() + 1 * 24 * 60 * 60 * 1000);
         await db.execute(
             'INSERT INTO refresh_tokens (admin_id, token, expires_at) VALUES (?, ?, ?)',
             [admin.id, refreshToken, expiresAt]
@@ -49,7 +49,7 @@ exports.logout = async (req, res) => {
     }
 
     try {
-        // Xóa refresh token khỏi database
+        // Xóa token khỏi database
         const [result] = await db.execute(
             'DELETE FROM refresh_tokens WHERE token = ?',
             [refreshToken]
